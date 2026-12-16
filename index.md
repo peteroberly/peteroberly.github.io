@@ -1,6 +1,9 @@
 
----
- title: Welcome!
----
+Oregon State University - Cascades
 
-I'm Peter Oberly. I am a math instructor at [Oregon State University - Cascades](https://osucascades.edu/) in beautiful Bend, Oregon.
+1500 SW Chandler Ave
+
+Bend, Oregon 97702
+
+oberlyp@oregonstate.edu
+
