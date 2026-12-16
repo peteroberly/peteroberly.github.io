@@ -1,5 +1,7 @@
 # Teaching
 
+Current students: please see Canvas for office hour information.
+
 ## Development
 
 - Large Course Instructor Discussion Group, University of Rochester, Spring 2025.
