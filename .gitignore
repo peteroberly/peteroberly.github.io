@@ -1,0 +1,10 @@
+# Ignore all Obsidian configurations, themes, and plugins
+.obsidian/
+
+# Obsidian trash & OS files
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.sh
