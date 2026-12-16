@@ -25,8 +25,6 @@
 
 ## AWARDS
 
-Graduate Student Excellence Award, Oregon State University, 2023.
-
-Outstanding Performance in Coursework Award, Oregon State University, 2021.
-
-F. S. Cater Prize, Portland State University, 2018.
+- Graduate Student Excellence Award, Oregon State University, 2023.
+- Outstanding Performance in Coursework Award, Oregon State University, 2021.
+- F. S. Cater Prize, Portland State University, 2018.
