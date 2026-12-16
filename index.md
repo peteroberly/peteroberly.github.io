@@ -8,6 +8,9 @@ I'm an instructor of mathematics at [Oregon State University - Cascades](https:/
 ## Contact
 
 Oregon State University - Cascades
+
 1500 SW Chandler Ave
+
 Bend, Oregon 97702 
+
 oberlyp at oregonstate.edu 

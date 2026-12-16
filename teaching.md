@@ -1,3 +1,5 @@
+|[About](https://peteroberly.github.io/) | [CV](https://peteroberly.github.io/cv) | [Research](https://peteroberly.github.io/research) | [Teaching](https://peteroberly.github.io/teaching) |
+
 # Teaching
 
 Current students: please see Canvas for office hour information.

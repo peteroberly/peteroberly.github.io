@@ -1,3 +1,5 @@
+|[About](https://peteroberly.github.io/) | [CV](https://peteroberly.github.io/cv) | [Research](https://peteroberly.github.io/research) | [Teaching](https://peteroberly.github.io/teaching) |
+
 # Research
 
 I work in dynamical systems and number theory. My speciality is [arithmetic dynamics](https://en.wikipedia.org/wiki/Arithmetic_dynamics).
