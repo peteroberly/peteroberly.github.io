@@ -8,7 +8,25 @@
     - Advisor: J.J.P. Veerman
 - University of Minnesota - Twin Cities, B.S., Mathematics, 2013.
 
-## Employment
+## Appointments
 
 - Oregon State University - Cascades, Instructor of Mathematics, 2026--present.
 - University of Rochester, Visiting Assistant Professor, Mathematics, 2023--2026.
+
+## INVITED TALKS
+
+- *Department Colloquium*, Vassar College, Poughkeepsie, NY., Nov. 2025
+- *Workshop on Dynamics of Multiple Maps*, American Institute of Mathematics, Pasadena, CA., Nov. 2025
+- *AMS Special Session on Algebraic and Arithmetic Dynamics*, Fall Central Sectional Meeting, St. Louis, MO., Oct. 2025
+- *Number Theory Seminar*, University of Waterloo, Waterloo, ON, Canada., March 2024
+- *Number Theory Seminar*, Oklahoma State University, Stillwater, OK., Feb. 2023
+- *AMS Special Session on Recent Advances in Arithmetic Dynamics*, Joint Mathematics Meeting, Boston, MA., Jan. 2023
+- *AMS Special Session on Arithmetic Dynamics*, Fall Western Sectional Meeting, Salt Lake City, UT., Oct. 2022
+
+## AWARDS
+
+Graduate Student Excellence Award, Oregon State University, 2023.
+
+Outstanding Performance in Coursework Award, Oregon State University, 2021.
+
+F. S. Cater Prize, Portland State University, 2018.
