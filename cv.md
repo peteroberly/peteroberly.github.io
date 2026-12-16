@@ -13,7 +13,7 @@
 - Oregon State University - Cascades, Instructor of Mathematics, 2026--present.
 - University of Rochester, Visiting Assistant Professor, Mathematics, 2023--2026.
 
-## INVITED TALKS
+## Invited talks
 
 - *Department Colloquium*, Vassar College, Poughkeepsie, NY., Nov. 2025
 - *Workshop on Dynamics of Multiple Maps*, American Institute of Mathematics, Pasadena, CA., Nov. 2025
@@ -23,7 +23,7 @@
 - *AMS Special Session on Recent Advances in Arithmetic Dynamics*, Joint Mathematics Meeting, Boston, MA., Jan. 2023
 - *AMS Special Session on Arithmetic Dynamics*, Fall Western Sectional Meeting, Salt Lake City, UT., Oct. 2022
 
-## AWARDS
+## Awards
 
 - Graduate Student Excellence Award, Oregon State University, 2023.
 - Outstanding Performance in Coursework Award, Oregon State University, 2021.
